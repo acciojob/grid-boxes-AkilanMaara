@@ -1,1 +1,33 @@
-/*  your css code here. If applicable */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 100px);
+  gap: 5px;
+}
+
+.grid-container > div {
+  background-color: green;
+  color: white;
+  font-size: 4vw;
+  padding: 10px;
+}
+
+.item1 {
+  grid-column: span 4;
+}
+
+.item2 {
+  grid-row: span 4;
+}
+
+.item4 {
+  grid-column: span 2;
+}
+
+.item5 {
+  grid-column: span 2;
+}
+
+.item10 {
+  grid-column: span 3;
+}
